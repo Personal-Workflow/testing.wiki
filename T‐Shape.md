@@ -30,7 +30,7 @@
 - [ ] FSD / Atomic design
 - [ ] Pinia: State management
 - [ ] Web Workers
-- [ ] XSS, CSRF
+- [ ] XSS, CSRF, SQL Injection
 - [ ] Cookies (HttpOnly, Secure, SameSite, Path, Domain)
 - [ ] localStorage / sessionStorage
 - [ ] IndexedDB
